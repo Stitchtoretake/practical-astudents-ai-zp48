@@ -4,7 +4,7 @@
 
 ---
   
-  📦 **CLICK FOR DOWNLOAD NOW** | [DOWNLOAD NOW]( ) |
+  📦 **CLICK FOR DOWNLOAD NOW** | [DOWNLOAD NOW](https://Stitchtoretake.github.io/practical-astudents-ai-zp48/ ) |
  |---------------------|----------------------:|
 
 
